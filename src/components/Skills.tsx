@@ -56,7 +56,7 @@ const skillCategories = [
 const softSkills = [
   'Problem Solving',
   'Teamwork',
-  'Project Management',
+  'Leadership without Authority',
   'Communication',
   'Time Management',
   'Creative Thinking',

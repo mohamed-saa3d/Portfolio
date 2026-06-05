@@ -21,8 +21,8 @@ const contactInfo = [
   {
     icon: Mail,
     title: 'Email',
-    value: 'mohamed.saad2827822772@gmail.com',
-    href: 'mailto:mohamed.saad2827822772@gmail.com'
+    value: 'mohammedsaad.v7@gmail.com',
+    href: 'mailto:mohammedsaad.v7@gmail.com'
   },
   {
     icon: Phone,
@@ -54,7 +54,7 @@ const socialLinks = [
   {
     icon: Mail,
     title: 'Email',
-    href: 'mailto:mohamed.saad2827822772@gmail.com',
+    href: 'mailto:mohammedsaad.v7@gmail.com',
     color: 'hover:text-red-500'
   }
 ];

@@ -167,9 +167,12 @@ All colors MUST be HSL. Cosmic theme with electric accents.
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   }
 
-    /* Ensure container elements don't introduce horizontal overflow */
+        /* Ensure container elements don't introduce horizontal or vertical overflow
+           Containers should flow with the page and not create their own scrollers. */
     .container {
-      overflow-x: hidden;
+      /* Force container to not create its own scroller. Keep horizontal hidden, allow vertical flow. */
+        overflow: visible !important;
+        overflow-x: hidden !important;
     }
   html {
     scroll-behavior: smooth;
@@ -267,7 +270,7 @@ All colors MUST be HSL. Cosmic theme with electric accents.
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  background: linear-gradient(180deg, rgba(25, 0, 253, 0.02), rgba(255,255,255,0.01));
   border-radius: 9999px;
 }
 

@@ -10,7 +10,7 @@ const projects = [
   {
     id: 1,
     title: 'Is-Used Marketplace — Backend',
-    github: 'https://github.com/moHamedsaADHA/is-used-backend-node.js-with-ts-',
+    github: 'https://github.com/mohamed-saa3d//is-used-backend-node.js-with-ts-',
     demo: '#',
     role: 'Backend Developer',
     duration: '50+ hours',
@@ -110,7 +110,7 @@ const projects = [
   {
     id: 2,
     title: 'DW Education Platform',
-    github: 'https://github.com/moHamedsaADHA/Dracode-Courses-Platform-',
+    github: 'https://github.com/mohamed-saa3d//Dracode-Courses-Platform-',
     demo: 'https://dracode-courses.vercel.app/',
     role: 'Full-Stack Developer',
     duration: '+100 hours',
@@ -157,7 +157,7 @@ const projects = [
   {
     id: 3,
     title: 'Professional Portfolio',
-    github: 'https://github.com/moHamedsaADHA/Portfolio',
+    github: 'https://github.com/mohamed-saa3d//Portfolio',
     demo: 'edsaad.vercel.app',
     role: 'Frontend Developer',
     duration: '30+ hours',
@@ -171,7 +171,7 @@ const projects = [
   {
     id: 4,
     title: 'Online Restaurant Platform',
-    github: 'https://github.com/moHamedsaADHA/resturant',
+    github: 'https://github.com/mohamed-saa3d//resturant',
     demo: 'https://lnkd.in/dDA8ygJn',
     role: 'Front-End Developer',
     duration: '60+ hours',
@@ -413,8 +413,8 @@ export function Projects() {
                           </div>
                         </DialogHeader>
 
-                        {/* Scrollable content area: render explicit details JSX if present (exact content), otherwise fallback to default layout */}
-                        <div className="px-6 pb-6 overflow-y-auto max-h-[calc(92vh-6rem)] md:max-h-[calc(90vh-6rem)] lg:max-h-[calc(85vh-6rem)] custom-scrollbar">
+                        {/* Content area (use page scroll rather than an internal scroller) */}
+                        <div className="px-6 pb-6">
                           {project.details ? (
                             // Render the provided JSX details exactly as authored
                             project.details

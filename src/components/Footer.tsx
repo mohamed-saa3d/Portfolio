@@ -58,7 +58,7 @@ export function Footer() {
                 className="glass-card hover:shadow-accent-glow transition-all duration-300"
                 asChild
               >
-                <a href="mailto:mohamed.saad2827822772@gmail.com" aria-label="Email">
+                <a href="mailto:mohammedsaad.v7@gmail.com" aria-label="Email">
                   <Mail className="h-4 w-4" />
                 </a>
               </Button>
@@ -78,7 +78,7 @@ export function Footer() {
                 className="glass-card hover:shadow-accent-glow transition-all duration-300"
                 asChild
               >
-                <a href="https://github.com/moHamedsaADHA" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <a href="https://github.com/mohamed-saa3d/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                   <Github className="h-4 w-4" />
                 </a>
               </Button>
@@ -138,7 +138,7 @@ export function Footer() {
               <li>UI/UX Design</li>
               <li>RESTful APIs</li>
               <li>Database Design</li>
-              <li>Project Management</li>
+              <li>Leadership without Authority</li>
               <li>Technical Consulting</li>
             </ul>
           </motion.div>

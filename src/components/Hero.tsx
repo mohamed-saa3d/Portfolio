@@ -56,7 +56,7 @@ export function Hero() {
             <div className="flex flex-wrap justify-center gap-2 mb-4">
               <Badge variant="secondary" className="glass-card">Full-Stack Developer</Badge>
               <Badge variant="secondary" className="glass-card">UI/UX Designer</Badge>
-              <Badge variant="secondary" className="glass-card">Project Management</Badge>
+              <Badge variant="secondary" className="glass-card">Leadership without Authority</Badge>
             </div>
             <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto text-balance">
               With 2+ years freelance experience and 14 completed projects. 
@@ -145,7 +145,7 @@ export function Hero() {
               className="glass-card hover:shadow-accent-glow transition-all duration-300"
               asChild
             >
-              <a href="mailto:mohamed.saad2827822772@gmail.com" aria-label="Email">
+              <a href="mailto:mohammedsaad.v7@gmail.com" aria-label="Email">
                 <Mail className="h-5 w-5" />
               </a>
             </Button>
@@ -155,7 +155,7 @@ export function Hero() {
               className="glass-card hover:shadow-accent-glow transition-all duration-300"
               asChild
             >
-              <a href="https://www.linkedin.com/in/mohamed-saad-b33767320/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/mohamed-saad-dev/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5" />
               </a>
             </Button>
@@ -165,7 +165,7 @@ export function Hero() {
               className="glass-card hover:shadow-accent-glow transition-all duration-300"
               asChild
             >
-              <a href="https://github.com/moHamedsaADHA" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <a href="https://github.com/mohamed-saa3d/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github className="h-5 w-5" />
               </a>
             </Button>
